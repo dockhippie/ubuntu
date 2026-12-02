@@ -1,4 +1,4 @@
-FROM arm32v7/ubuntu:24.04@sha256:dc4ecc38a60d2027a31aca2da16cc21d41d6c6ff17e206e5bb29240d85333bd7 AS build
+FROM arm32v7/ubuntu:24.04@sha256:b86849f8b8e946cc016a1b5068a8168dbbba9c3b437f191d3fbc097be1aa77aa AS build
 
 ENV TERM=xterm
 ENV DEBIAN_FRONTEND=noninteractive
@@ -34,7 +34,7 @@ RUN wget --no-check-certificate -O /tmp/su-exec https://github.com/tianon/gosu/r
   chmod +x /tmp/su-exec && \
   /tmp/su-exec --help >/dev/null
 
-FROM arm32v7/ubuntu:24.04@sha256:dc4ecc38a60d2027a31aca2da16cc21d41d6c6ff17e206e5bb29240d85333bd7
+FROM arm32v7/ubuntu:24.04@sha256:b86849f8b8e946cc016a1b5068a8168dbbba9c3b437f191d3fbc097be1aa77aa
 
 ENV CRON_ENABLED=false
 ENV TERM=xterm
