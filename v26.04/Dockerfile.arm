@@ -34,7 +34,7 @@ RUN wget --no-check-certificate -O /tmp/su-exec https://github.com/tianon/gosu/r
   chmod +x /tmp/su-exec && \
   /tmp/su-exec --help >/dev/null
 
-FROM arm32v7/ubuntu:24.04@sha256:b86849f8b8e946cc016a1b5068a8168dbbba9c3b437f191d3fbc097be1aa77aa
+FROM arm32v7/ubuntu:24.04@sha256:baa5da4ec274a824b376a2f5688e90c262c45156fffecbc9a2b629427c2fdbb3
 
 ENV CRON_ENABLED=false
 ENV TERM=xterm
